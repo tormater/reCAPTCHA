@@ -1,0 +1,9 @@
+{
+  "title": "reCAPTCHA",
+  "author": "[url=https://github.com/tormater]Tormater Organization[/url]", 
+  "readme": "Use Google's reCAPTCHA instead of the default captcha.",
+    "settings": [
+        {"id":"site_key", "name":"Site key", "type":"string", "default":""},
+        {"id":"secret_key","name":"Secret key","type":"string","default":""}
+    ]
+}
